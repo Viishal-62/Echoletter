@@ -1,3 +1,5 @@
+Cooking partner soumen
+
 # Echoletter
 Echoletter is a "set it and forget it" newsletter service. Tell it what you're interested in, and our AI agent does the rest: finds the latest articles, writes a concise custom summary, and delivers it to you on a daily or weekly cadence.
 
